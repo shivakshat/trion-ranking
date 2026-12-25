@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TRION | Ranking & Leaderboard</title>
+    <link rel="icon" type="image/jpeg" href="assets/images/trion-logo.jpeg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+    <div class="brand">
+        <img src="assets/images/trion-logo.jpeg"
+             alt="TRION Club Logo">
+
+        <div>
+            <p>Ranking & Leaderboard</p>
+        </div>
+    </div>
+</header>
+
+    <main>
+        <!-- Dashboard content will come here -->
+
+<main class="dashboard">
+
+    <!-- Dashboard Heading -->
+    <section class="dashboard-heading">
+        <div>
+            <h2>Member Rankings</h2>
+            <p>Track member performance and progression.</p>
+        </div>
+    </section>
+
+    <!-- Statistics Cards -->
+    <section class="stats-container">
+
+        <div class="stat-card">
+            <h3>Total Members</h3>
+            <p id="total-members">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Core Members</h3>
+            <p id="core-members">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Normal Members</h3>
+            <p id="normal-members">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Highest Rating</h3>
+            <p id="highest-rating">0</p>
+        </div>
+
+    </section>
+
+    <!-- Search and Filters -->
+    <section class="controls">
+
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search members..."
+        >
+
+        <select id="category-filter">
+            <option value="all">All Members</option>
+            <option value="Core">Core Members</option>
+            <option value="Normal">Normal Members</option>
+        </select>
+
+        <select id="sort-filter">
+            <option value="rating-desc">Highest Rating</option>
+            <option value="rating-asc">Lowest Rating</option>
+            <option value="name-asc">Name (A-Z)</option>
+        </select>
+
+    </section>
+
+    <!-- Leaderboard -->
+    <section class="leaderboard-section">
+
+        <h3>Leaderboard</h3>
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Member</th>
+                        <th>Category</th>
+                        <th>Rating</th>
+                        <th>Movement</th>
+                    </tr>
+                </thead>
+
+                <tbody id="leaderboard-body">
+                    <!-- JavaScript will insert members here -->
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+</main>
+
+    </main>
+
+<!-- Member Performance Modal -->
+<div id="member-modal" class="modal">
+
+    <div class="modal-content">
+
+        <button id="close-modal" class="close-modal">&times;</button>
+
+        <h2 id="modal-member-name">Member Name</h2>
+
+        <p id="modal-member-category">Category</p>
+
+        <div class="performance-details">
+
+            <div>
+                <h4>Current Rank</h4>
+                <p id="modal-rank">--</p>
+            </div>
+
+            <div>
+                <h4>Current Rating</h4>
+                <p id="modal-rating">--</p>
+            </div>
+
+            <div>
+                <h4>Previous Rank</h4>
+                <p id="modal-previous-rank">--</p>
+            </div>
+
+        </div>
+
+        <div class="rating-history">
+            <h3>Rating History</h3>
+            <div id="modal-history"></div>
+        </div>
+
+    </div>
+
+</div>
+
+    <script src="js/data.js"></script>
+    <script src="js/leaderboard.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
